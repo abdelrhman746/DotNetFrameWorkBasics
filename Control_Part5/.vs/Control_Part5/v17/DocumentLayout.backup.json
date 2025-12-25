@@ -1,0 +1,93 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|d:\\prvt\\programming advices\\course no.14\\control_part5\\frmcolordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|solutionrelative:frmcolordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmcolordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|solutionrelative:frmcolordialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D5D673D9-7017-422D-9D8F-7AE51E1866D0}|Control_Part5.csproj|solutionrelative:frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmMain.cs [Design]",
+              "RelativeToolTip": "frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T07:43:59.558Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmMain.cs",
+              "RelativeDocumentMoniker": "frmMain.cs",
+              "ToolTip": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmMain.cs",
+              "RelativeToolTip": "frmMain.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAjwKoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-21T12:49:40.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmColorDialog.cs",
+              "DocumentMoniker": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmColorDialog.cs",
+              "RelativeDocumentMoniker": "frmColorDialog.cs",
+              "ToolTip": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmColorDialog.cs*",
+              "RelativeToolTip": "frmColorDialog.cs*",
+              "ViewState": "AgIAAFUAAAAAAAAAAAArwG0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:09:35.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmColorDialog.cs [Design]",
+              "DocumentMoniker": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmColorDialog.cs",
+              "RelativeDocumentMoniker": "frmColorDialog.cs",
+              "ToolTip": "D:\\prvt\\Programming advices\\Course No.14\\Control_Part5\\frmColorDialog.cs [Design]*",
+              "RelativeToolTip": "frmColorDialog.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T13:09:20.572Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

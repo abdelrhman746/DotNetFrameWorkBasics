@@ -1,0 +1,10 @@
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.Properties.Resources.resources
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.TicTacToeGame.resources
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.csproj.GenerateResource.cache
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\bin\Debug\TicTacToeGame.exe.config
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\bin\Debug\TicTacToeGame.exe
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\bin\Debug\TicTacToeGame.pdb
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.exe
+D:\prvt\Programming advices\Course No.14\TicTacToeGame\obj\Debug\TicTacToeGame.pdb

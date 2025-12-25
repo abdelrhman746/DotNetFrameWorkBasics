@@ -1,0 +1,10 @@
+D:\prvt\Programming advices\Course No.14\Drawing\bin\Debug\Drawing.exe.config
+D:\prvt\Programming advices\Course No.14\Drawing\bin\Debug\Drawing.exe
+D:\prvt\Programming advices\Course No.14\Drawing\bin\Debug\Drawing.pdb
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.Form1.resources
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.Properties.Resources.resources
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.csproj.GenerateResource.cache
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.exe
+D:\prvt\Programming advices\Course No.14\Drawing\obj\Debug\Drawing.pdb

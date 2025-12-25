@@ -1,0 +1,10 @@
+D:\prvt\Programming advices\Course No.14\Control_Part2\bin\Debug\Control_Part2.exe.config
+D:\prvt\Programming advices\Course No.14\Control_Part2\bin\Debug\Control_Part2.exe
+D:\prvt\Programming advices\Course No.14\Control_Part2\bin\Debug\Control_Part2.pdb
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.csproj.AssemblyReference.cache
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.Form1.resources
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.Properties.Resources.resources
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.csproj.GenerateResource.cache
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.csproj.CoreCompileInputs.cache
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.exe
+D:\prvt\Programming advices\Course No.14\Control_Part2\obj\Debug\Control_Part2.pdb
